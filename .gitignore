@@ -1,1 +1,84 @@
+# ============================
+# Python
+# ============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env
+.env.*
+
+# ============================
+# IDEs
+# ============================
+.vscode/
+.idea/
+
+# ============================
+# Operating System
+# ============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================
+# Ultralytics / YOLO Outputs
+# ============================
+runs/
+*.pt
+*.onnx
+*.engine
+*.torchscript
+
+# ============================
+# Logs
+# ============================
+*.log
+
+# ============================
+# Cache
+# ============================
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# ============================
+# Jupyter
+# ============================
+.ipynb_checkpoints/
+
+# ============================
+# Dataset
+# ============================
+
+# Track dataset but ignore generated files
+data/cache/
+*.cache
+
+# ============================
+# Temporary Files
+# ============================
+*.tmp
+*.bak
+*.swp
+
+# ============================
+# Build
+# ============================
+build/
+dist/
+*.egg-info/
+
+# ============================
+# Model Checkpoints
+# ============================
+checkpoints/
+weights/
+
 /venv
+
+/book
