@@ -80,5 +80,6 @@ checkpoints/
 weights/
 
 /venv
-
 /book
+
+renamer.py
